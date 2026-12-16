@@ -86,4 +86,7 @@ panel.addEventListener('click',e=>{const b=e.target.closest('[data-action]');if(
 pauseBtn.addEventListener('click',pause);saveBtn.addEventListener('click',()=>{if(safeSave())tone(640,.12);else tone(110,.2)});document.getElementById('menuBtn').addEventListener('click',mainMenu);soundBtn.addEventListener('click',()=>{sound=!sound;try{localStorage.setItem('starDuel71Sound',sound?'on':'off')}catch(_){}soundBtn.textContent=sound?'♫ SOUND ON':'♫ SOUND OFF';if(sound)tone(580,.08)});soundBtn.textContent=sound?'♫ SOUND ON':'♫ SOUND OFF';mainMenu();hud();requestAnimationFrame(frame);
 })();
 </script>
+<!-- Cloudflare Web Analytics -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"9d9104cbb1cb4f1a93ffa1e0dade2a8f"}'></script>
+<!-- End Cloudflare Web Analytics -->
 </body></html>
